@@ -1,0 +1,64 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# IDE / editor
+.vscode/
+.idea/
+.claude/
+*.code-workspace
+
+# Environment files
+.env
+.env.local
+# Keep .env.example tracked
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary runtime files
+*.tmp
+*.temp
+tmp/
+temp/
+uploads/
+media/
+
+# Notebook / local artifacts
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.swp
+*.swo
+*.bak
