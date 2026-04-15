@@ -1,0 +1,20 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "hello",
+      "content": "first post"
+    },
+    {
+      "id": 2,
+      "title": "world",
+      "content": "second post"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "alice"
+    }
+  ]
+}
